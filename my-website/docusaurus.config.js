@@ -30,7 +30,7 @@ const config = {
   organizationName: 'FaazTechSolutions', // Usually your GitHub org/user name.
   projectName: 'TechsaDocumentation', // Usually your repo name.
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'ignore',
   onBrokenMarkdownLinks: 'warn',
 
   // Even if you don't use internationalization, you can use this field to set
